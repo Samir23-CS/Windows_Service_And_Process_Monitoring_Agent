@@ -1,0 +1,457 @@
+{
+    "processes": [
+        {
+            "name": "registry",
+            "path": "registry"
+        },
+        {
+            "name": "smss.exe",
+            "path": "c:\\windows\\system32\\smss.exe"
+        },
+        {
+            "name": "svchost.exe",
+            "path": "c:\\windows\\system32\\svchost.exe"
+        },
+        {
+            "name": "csrss.exe",
+            "path": "c:\\windows\\system32\\csrss.exe"
+        },
+        {
+            "name": "wininit.exe",
+            "path": "c:\\windows\\system32\\wininit.exe"
+        },
+        {
+            "name": "winlogon.exe",
+            "path": "c:\\windows\\system32\\winlogon.exe"
+        },
+        {
+            "name": "services.exe",
+            "path": "c:\\windows\\system32\\services.exe"
+        },
+        {
+            "name": "lsaiso.exe",
+            "path": "c:\\windows\\system32\\lsaiso.exe"
+        },
+        {
+            "name": "lsass.exe",
+            "path": "c:\\windows\\system32\\lsass.exe"
+        },
+        {
+            "name": "useroobebroker.exe",
+            "path": "c:\\windows\\system32\\oobe\\useroobebroker.exe"
+        },
+        {
+            "name": "msedgewebview2.exe",
+            "path": "c:\\program files (x86)\\microsoft\\edgewebview\\application\\144.0.3719.115\\msedgewebview2.exe"
+        },
+        {
+            "name": "fontdrvhost.exe",
+            "path": "c:\\windows\\system32\\fontdrvhost.exe"
+        },
+        {
+            "name": "dwm.exe",
+            "path": "c:\\windows\\system32\\dwm.exe"
+        },
+        {
+            "name": "filecoauth.exe",
+            "path": "c:\\program files\\microsoft onedrive\\26.012.0119.0002\\filecoauth.exe"
+        },
+        {
+            "name": "nvdisplay.container.exe",
+            "path": "c:\\windows\\system32\\driverstore\\filerepository\\nvam.inf_amd64_4ae7e10b45473e65\\display.nvcontainer\\nvdisplay.container.exe"
+        },
+        {
+            "name": "wudfhost.exe",
+            "path": "c:\\windows\\system32\\wudfhost.exe"
+        },
+        {
+            "name": "asuscertservice.exe",
+            "path": "c:\\program files (x86)\\asus\\asuscertservice\\1.2.40\\asuscertservice.exe"
+        },
+        {
+            "name": "memcompression",
+            "path": "memcompression"
+        },
+        {
+            "name": "audiodg.exe",
+            "path": "c:\\windows\\system32\\audiodg.exe"
+        },
+        {
+            "name": "asusoptimization.exe",
+            "path": "c:\\windows\\system32\\driverstore\\filerepository\\asussci2.inf_amd64_d5b92bc7afd7593a\\asusoptimization\\asusoptimization.exe"
+        },
+        {
+            "name": "code.exe",
+            "path": "c:\\users\\samir\\appdata\\local\\programs\\microsoft vs code\\code.exe"
+        },
+        {
+            "name": "spoolsv.exe",
+            "path": "c:\\windows\\system32\\spoolsv.exe"
+        },
+        {
+            "name": "armourycrate.service.exe",
+            "path": "c:\\program files\\asus\\armoury crate service\\armourycrate.service.exe"
+        },
+        {
+            "name": "asusptpservice.exe",
+            "path": "c:\\windows\\system32\\driverstore\\filerepository\\asusptpfilter.inf_amd64_1e467870260bcd2f\\asusptpservice.exe"
+        },
+        {
+            "name": "runtimebroker.exe",
+            "path": "c:\\windows\\system32\\runtimebroker.exe"
+        },
+        {
+            "name": "asussystemdiagnosis.exe",
+            "path": "c:\\windows\\system32\\driverstore\\filerepository\\asussci2.inf_amd64_d5b92bc7afd7593a\\asussystemdiagnosis\\asussystemdiagnosis.exe"
+        },
+        {
+            "name": "asussoftwaremanager.exe",
+            "path": "c:\\windows\\system32\\driverstore\\filerepository\\asussci2.inf_amd64_d5b92bc7afd7593a\\asussoftwaremanager\\asussoftwaremanager.exe"
+        },
+        {
+            "name": "dtsapo4service.exe",
+            "path": "c:\\windows\\system32\\dts\\pc\\apo4x\\dtsapo4service.exe"
+        },
+        {
+            "name": "asussystemanalysis.exe",
+            "path": "c:\\windows\\system32\\driverstore\\filerepository\\asussci2.inf_amd64_d5b92bc7afd7593a\\asussystemanalysis\\asussystemanalysis.exe"
+        },
+        {
+            "name": "asusappservice.exe",
+            "path": "c:\\windows\\system32\\driverstore\\filerepository\\asussci2.inf_amd64_d5b92bc7afd7593a\\asusappservice\\asusappservice.exe"
+        },
+        {
+            "name": "glidexservice.exe",
+            "path": "c:\\program files\\asus\\glidex\\glidexservice.exe"
+        },
+        {
+            "name": "asusswitch.exe",
+            "path": "c:\\windows\\system32\\driverstore\\filerepository\\asussci2.inf_amd64_d5b92bc7afd7593a\\asusswitch\\asusswitch.exe"
+        },
+        {
+            "name": "glidexnearservice.exe",
+            "path": "c:\\program files\\asus\\glidex\\glidexnear\\glidexnearservice.exe"
+        },
+        {
+            "name": "gamesdk.exe",
+            "path": "c:\\program files (x86)\\asus\\gamesdk service\\gamesdk.exe"
+        },
+        {
+            "name": "glidexremoteservice.exe",
+            "path": "c:\\program files\\asus\\glidex\\glidexremote\\glidexremoteservice.exe"
+        },
+        {
+            "name": "glidexserviceext.exe",
+            "path": "c:\\program files\\asus\\glidex\\glidexserviceext.exe"
+        },
+        {
+            "name": "lightingservice.exe",
+            "path": "c:\\program files (x86)\\lightingservice\\lightingservice.exe"
+        },
+        {
+            "name": "officeclicktorun.exe",
+            "path": "c:\\program files\\common files\\microsoft shared\\clicktorun\\officeclicktorun.exe"
+        },
+        {
+            "name": "mc-fw-host.exe",
+            "path": "c:\\program files\\mcafee\\wps\\1.35.148.1\\mc-fw-host.exe"
+        },
+        {
+            "name": "nvcontainer.exe",
+            "path": "c:\\program files\\nvidia corporation\\nvcontainer\\nvcontainer.exe"
+        },
+        {
+            "name": "rogliveservice.exe",
+            "path": "c:\\program files\\asus\\rog live service\\rogliveservice.exe"
+        },
+        {
+            "name": "rtkauduservice64.exe",
+            "path": "c:\\windows\\system32\\driverstore\\filerepository\\realtekservice.inf_amd64_a5b5950537cd134e\\rtkauduservice64.exe"
+        },
+        {
+            "name": "rtkbtmanserv.exe",
+            "path": "c:\\windows\\system32\\driverstore\\filerepository\\rtkbtfilter.inf_amd64_899e279b64ed2cb5\\rtkbtmanserv.exe"
+        },
+        {
+            "name": "wslservice.exe",
+            "path": "c:\\program files\\wsl\\wslservice.exe"
+        },
+        {
+            "name": "searchindexer.exe",
+            "path": "c:\\windows\\system32\\searchindexer.exe"
+        },
+        {
+            "name": "wmiprvse.exe",
+            "path": "c:\\windows\\system32\\wbem\\wmiprvse.exe"
+        },
+        {
+            "name": "taskhostw.exe",
+            "path": "c:\\windows\\system32\\taskhostw.exe"
+        },
+        {
+            "name": "sihost.exe",
+            "path": "c:\\windows\\system32\\sihost.exe"
+        },
+        {
+            "name": "asusoptimizationstartuptask.exe",
+            "path": "c:\\windows\\system32\\driverstore\\filerepository\\asussci2.inf_amd64_d5b92bc7afd7593a\\asusoptimization\\asusoptimizationstartuptask.exe"
+        },
+        {
+            "name": "ashotplugctrl.exe",
+            "path": "c:\\program files\\asus\\asus hotplug controller\\ashotplugctrl.exe"
+        },
+        {
+            "name": "acpowernotification.exe",
+            "path": "c:\\program files (x86)\\asus\\armourydevice\\dll\\acpowernotification\\acpowernotification.exe"
+        },
+        {
+            "name": "asussmartdisplaycontrol.exe",
+            "path": "c:\\program files (x86)\\asus\\asus smart display control\\asussmartdisplaycontrol.exe"
+        },
+        {
+            "name": "lockapp.exe",
+            "path": "c:\\windows\\systemapps\\microsoft.lockapp_cw5n1h2txyewy\\lockapp.exe"
+        },
+        {
+            "name": "bravecrashhandler.exe",
+            "path": "c:\\users\\samir\\appdata\\local\\bravesoftware\\update\\1.3.361.151\\bravecrashhandler.exe"
+        },
+        {
+            "name": "smartscreen.exe",
+            "path": "c:\\windows\\system32\\smartscreen.exe"
+        },
+        {
+            "name": "asus_framework.exe",
+            "path": "c:\\program files (x86)\\asus\\armourydevice\\asus_framework.exe"
+        },
+        {
+            "name": "python.exe",
+            "path": "c:\\program files\\windowsapps\\pythonsoftwarefoundation.pythonmanager_25.2.240.0_x64__3847v3x7pw1km\\python.exe"
+        },
+        {
+            "name": "armourycrate.usersessionhelper.exe",
+            "path": "c:\\program files\\asus\\armoury crate service\\armourycrate.usersessionhelper.exe"
+        },
+        {
+            "name": "conhost.exe",
+            "path": "c:\\windows\\system32\\conhost.exe"
+        },
+        {
+            "name": "asushotkey.exe",
+            "path": "c:\\windows\\system32\\driverstore\\filerepository\\asussci2.inf_amd64_d5b92bc7afd7593a\\asusoptimization\\asushotkey.exe"
+        },
+        {
+            "name": "gamingservicesnet.exe",
+            "path": "c:\\program files\\windowsapps\\microsoft.gamingservices_33.108.12001.0_x64__8wekyb3d8bbwe\\gamingservicesnet.exe"
+        },
+        {
+            "name": "gamingservices.exe",
+            "path": "c:\\program files\\windowsapps\\microsoft.gamingservices_33.108.12001.0_x64__8wekyb3d8bbwe\\gamingservices.exe"
+        },
+        {
+            "name": "searchprotocolhost.exe",
+            "path": "c:\\windows\\system32\\searchprotocolhost.exe"
+        },
+        {
+            "name": "aacambientlighting.exe",
+            "path": "c:\\program files\\asus\\aacambienthal\\aacambientlighting.exe"
+        },
+        {
+            "name": "explorer.exe",
+            "path": "c:\\windows\\explorer.exe"
+        },
+        {
+            "name": "brave.exe",
+            "path": "c:\\users\\samir\\appdata\\local\\bravesoftware\\brave-browser\\application\\brave.exe"
+        },
+        {
+            "name": "aggregatorhost.exe",
+            "path": "c:\\windows\\system32\\aggregatorhost.exe"
+        },
+        {
+            "name": "crossdeviceresume.exe",
+            "path": "c:\\windows\\systemapps\\microsoftwindows.client.cbs_cw5n1h2txyewy\\crossdeviceresume.exe"
+        },
+        {
+            "name": "servicehost.exe",
+            "path": "c:\\program files\\mcafee\\webadvisor\\servicehost.exe"
+        },
+        {
+            "name": "armourysocketserver.exe",
+            "path": "c:\\program files (x86)\\asus\\armourydevice\\dll\\armourysocketserver\\armourysocketserver.exe"
+        },
+        {
+            "name": "codesetup-stable-072586267e68ece9a47aa43f8c108e0dcbf44622.tmp",
+            "path": "c:\\users\\samir\\appdata\\local\\temp\\is-9ieup.tmp\\codesetup-stable-072586267e68ece9a47aa43f8c108e0dcbf44622.tmp"
+        },
+        {
+            "name": "armouryhtmldebugserver.exe",
+            "path": "c:\\program files (x86)\\asus\\armourydevice\\dll\\armourysocketserver\\armouryhtmldebugserver.exe"
+        },
+        {
+            "name": "dllhost.exe",
+            "path": "c:\\windows\\system32\\dllhost.exe"
+        },
+        {
+            "name": "armourycrate.exe",
+            "path": "c:\\program files\\windowsapps\\b9eced6f.armourycrate_6.4.7.0_x64__qmba6cd70vzyy\\armourycrate.exe"
+        },
+        {
+            "name": "mc-neo-host.exe",
+            "path": "c:\\program files\\mcafee\\wps\\1.35.148.1\\neo\\mc-neo-host.exe"
+        },
+        {
+            "name": "crossdeviceservice.exe",
+            "path": "c:\\program files\\windowsapps\\microsoftwindows.crossdevice_1.26011.30.0_x64__cw5n1h2txyewy\\crossdeviceservice.exe"
+        },
+        {
+            "name": "startmenuexperiencehost.exe",
+            "path": "c:\\windows\\systemapps\\microsoft.windows.startmenuexperiencehost_cw5n1h2txyewy\\startmenuexperiencehost.exe"
+        },
+        {
+            "name": "searchhost.exe",
+            "path": "c:\\windows\\systemapps\\microsoftwindows.client.cbs_cw5n1h2txyewy\\searchhost.exe"
+        },
+        {
+            "name": "uihost.exe",
+            "path": "c:\\program files\\mcafee\\webadvisor\\uihost.exe"
+        },
+        {
+            "name": "sppsvc.exe",
+            "path": "c:\\windows\\system32\\sppsvc.exe"
+        },
+        {
+            "name": "shellexperiencehost.exe",
+            "path": "c:\\windows\\systemapps\\shellexperiencehost_cw5n1h2txyewy\\shellexperiencehost.exe"
+        },
+        {
+            "name": "shellhost.exe",
+            "path": "c:\\windows\\system32\\shellhost.exe"
+        },
+        {
+            "name": "widgets.exe",
+            "path": "c:\\program files\\windowsapps\\microsoftwindows.client.webexperience_526.1202.40.0_x64__cw5n1h2txyewy\\dashboard\\widgets.exe"
+        },
+        {
+            "name": "asusosd.exe",
+            "path": "c:\\windows\\system32\\driverstore\\filerepository\\asussci2.inf_amd64_d5b92bc7afd7593a\\asusoptimization\\asusosd.exe"
+        },
+        {
+            "name": "asussoftwaremanageragent.exe",
+            "path": "c:\\windows\\system32\\driverstore\\filerepository\\asussci2.inf_amd64_d5b92bc7afd7593a\\asussoftwaremanager\\asussoftwaremanageragent.exe"
+        },
+        {
+            "name": "ctfmon.exe",
+            "path": "c:\\windows\\system32\\ctfmon.exe"
+        },
+        {
+            "name": "searchfilterhost.exe",
+            "path": "c:\\windows\\system32\\searchfilterhost.exe"
+        },
+        {
+            "name": "codesetup-stable-072586267e68ece9a47aa43f8c108e0dcbf44622.exe",
+            "path": "c:\\users\\samir\\appdata\\local\\temp\\vscode-stable-user-x64\\codesetup-stable-072586267e68ece9a47aa43f8c108e0dcbf44622.exe"
+        },
+        {
+            "name": "securityhealthsystray.exe",
+            "path": "c:\\windows\\system32\\securityhealthsystray.exe"
+        },
+        {
+            "name": "securityhealthservice.exe",
+            "path": "c:\\windows\\system32\\securityhealthservice.exe"
+        },
+        {
+            "name": "unsecapp.exe",
+            "path": "c:\\windows\\system32\\wbem\\unsecapp.exe"
+        },
+        {
+            "name": "textinputhost.exe",
+            "path": "c:\\windows\\systemapps\\microsoftwindows.client.cbs_cw5n1h2txyewy\\textinputhost.exe"
+        },
+        {
+            "name": "bravecrashhandler64.exe",
+            "path": "c:\\users\\samir\\appdata\\local\\bravesoftware\\update\\1.3.361.151\\bravecrashhandler64.exe"
+        },
+        {
+            "name": "applicationframehost.exe",
+            "path": "c:\\windows\\system32\\applicationframehost.exe"
+        },
+        {
+            "name": "msedge.exe",
+            "path": "c:\\program files (x86)\\microsoft\\edge\\application\\msedge.exe"
+        },
+        {
+            "name": "notepad.exe",
+            "path": "c:\\program files\\windowsapps\\microsoft.windowsnotepad_11.2510.14.0_x64__8wekyb3d8bbwe\\notepad\\notepad.exe"
+        },
+        {
+            "name": "onedrive.exe",
+            "path": "c:\\program files\\microsoft onedrive\\onedrive.exe"
+        },
+        {
+            "name": "xboxpcappft.exe",
+            "path": "c:\\program files\\windowsapps\\microsoft.gamingapp_2512.1001.36.0_x64__8wekyb3d8bbwe\\xboxpcappft.exe"
+        },
+        {
+            "name": "ms-teams.exe",
+            "path": "c:\\program files\\windowsapps\\msteams_26015.1706.4351.4392_x64__8wekyb3d8bbwe\\ms-teams.exe"
+        },
+        {
+            "name": "filesynchelper.exe",
+            "path": "c:\\program files\\microsoft onedrive\\26.012.0119.0002\\filesynchelper.exe"
+        },
+        {
+            "name": "copilot.exe",
+            "path": "c:\\program files\\windowsapps\\microsoft.copilot_1.25121.84.0_x64__8wekyb3d8bbwe\\copilot.exe"
+        },
+        {
+            "name": "whatsapp.root.exe",
+            "path": "c:\\program files\\windowsapps\\5319275a.whatsappdesktop_2.2605.103.0_x64__cv1g1gvanyjgm\\whatsapp.root.exe"
+        },
+        {
+            "name": "pet.exe",
+            "path": "c:\\users\\samir\\.vscode\\extensions\\ms-python.vscode-python-envs-1.16.0-win32-x64\\python-env-tools\\bin\\pet.exe"
+        },
+        {
+            "name": "sdxhelper.exe",
+            "path": "c:\\program files\\microsoft office\\root\\office16\\sdxhelper.exe"
+        },
+        {
+            "name": "m365copilot.exe",
+            "path": "c:\\program files\\windowsapps\\microsoft.microsoftofficehub_19.2602.43241.0_x64__8wekyb3d8bbwe\\m365copilot.exe"
+        },
+        {
+            "name": "onenotem.exe",
+            "path": "c:\\program files\\microsoft office\\root\\office16\\onenotem.exe"
+        },
+        {
+            "name": "powershell.exe",
+            "path": "c:\\windows\\system32\\windowspowershell\\v1.0\\powershell.exe"
+        },
+        {
+            "name": "systemsettings.exe",
+            "path": "c:\\windows\\immersivecontrolpanel\\systemsettings.exe"
+        },
+        {
+            "name": "widgetservice.exe",
+            "path": "c:\\program files\\windowsapps\\microsoft.widgetsplatformruntime_1.6.14.0_x64__8wekyb3d8bbwe\\widgetservice\\widgetservice.exe"
+        },
+        {
+            "name": "appactions.exe",
+            "path": "c:\\windows\\systemapps\\microsoftwindows.client.cbs_cw5n1h2txyewy\\appactions.exe"
+        },
+        {
+            "name": "phoneexperiencehost.exe",
+            "path": "c:\\program files\\windowsapps\\microsoft.yourphone_1.26011.42.0_x64__8wekyb3d8bbwe\\phoneexperiencehost.exe"
+        },
+        {
+            "name": "python.exe",
+            "path": "c:\\users\\samir\\appdata\\local\\python\\pythoncore-3.14-64\\python.exe"
+        },
+        {
+            "name": "backgroundtaskhost.exe",
+            "path": "c:\\windows\\system32\\backgroundtaskhost.exe"
+        }
+    ],
+    "created_at": "2026-02-20T16:24:56.646252"
+}

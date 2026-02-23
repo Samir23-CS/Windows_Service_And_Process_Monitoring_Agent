@@ -1,0 +1,115 @@
+{
+    "agent_version": "1.2",
+    "host": "LAPTOP-UHBQJB4B",
+    "timestamp": "2026-02-20T16:28:10.585169+00:00",
+    "modules": {
+        "process_monitor": [
+            {
+                "alert_id": "b58701bc-77a7-4e21-bb40-e79d7bbdeec2",
+                "module": "process_monitor",
+                "type": "process",
+                "process_name": "smartscreen.exe",
+                "pid": 9664,
+                "parent": "svchost.exe",
+                "file_path": "C:\\Windows\\System32\\smartscreen.exe",
+                "sha256": "320529ad57bec40f067baa8a34e0ae5596061af880a3cdb6181940ab721c4af6",
+                "digital_signature": "Unknown",
+                "severity": "High",
+                "score": 5,
+                "reasons": [
+                    "New executable not in baseline"
+                ]
+            },
+            {
+                "alert_id": "7290c37c-3f38-420d-b597-0b1ceb21b9d3",
+                "module": "process_monitor",
+                "type": "process",
+                "process_name": "CodeSetup-stable-072586267e68ece9a47aa43f8c108e0dcbf44622.tmp",
+                "pid": 13644,
+                "parent": "CodeSetup-stable-072586267e68ece9a47aa43f8c108e0dcbf44622.exe",
+                "file_path": "C:\\Users\\SAMIR\\AppData\\Local\\Temp\\is-9IEUP.tmp\\CodeSetup-stable-072586267e68ece9a47aa43f8c108e0dcbf44622.tmp",
+                "sha256": "8c1b648f71670b71749d5bd0a24e1f6bbef518e5b308e254a213483b0c905f16",
+                "digital_signature": "Unknown",
+                "severity": "Medium",
+                "score": 3,
+                "reasons": [
+                    "Executed from high-risk directory"
+                ]
+            },
+            {
+                "alert_id": "5cc9c7f9-2d4b-4ebc-913d-e96b52720312",
+                "module": "process_monitor",
+                "type": "process",
+                "process_name": "sppsvc.exe",
+                "pid": 16512,
+                "parent": "services.exe",
+                "file_path": "C:\\Windows\\System32\\sppsvc.exe",
+                "sha256": "d493050f0589a7b389ffa69358920eddea527c68da11666eebefcef0120399b9",
+                "digital_signature": "Unknown",
+                "severity": "High",
+                "score": 5,
+                "reasons": [
+                    "New executable not in baseline"
+                ]
+            },
+            {
+                "alert_id": "94909710-a5f6-4f2c-9f8c-356f5c83ba92",
+                "module": "process_monitor",
+                "type": "process",
+                "process_name": "SearchFilterHost.exe",
+                "pid": 19316,
+                "parent": "SearchIndexer.exe",
+                "file_path": "C:\\Windows\\System32\\SearchFilterHost.exe",
+                "sha256": "2aa223705535c42e12563b8ddb83cec5e39561e215d7e8dbe57d61e812ff775d",
+                "digital_signature": "Unknown",
+                "severity": "High",
+                "score": 5,
+                "reasons": [
+                    "New executable not in baseline"
+                ]
+            },
+            {
+                "alert_id": "9e6f8e08-f05e-4a94-9938-a71746f85068",
+                "module": "process_monitor",
+                "type": "process",
+                "process_name": "CodeSetup-stable-072586267e68ece9a47aa43f8c108e0dcbf44622.exe",
+                "pid": 19972,
+                "parent": "Code.exe",
+                "file_path": "C:\\Users\\SAMIR\\AppData\\Local\\Temp\\vscode-stable-user-x64\\CodeSetup-stable-072586267e68ece9a47aa43f8c108e0dcbf44622.exe",
+                "sha256": "fec669fd20fd33d5a8d5d46f5c4287059bdefaea9210595f0f97b6cc49b0e8c9",
+                "digital_signature": "Unknown",
+                "severity": "Medium",
+                "score": 3,
+                "reasons": [
+                    "Executed from high-risk directory"
+                ]
+            },
+            {
+                "alert_id": "249b5cd6-e883-4c79-8948-09f63226765d",
+                "module": "process_monitor",
+                "type": "process",
+                "process_name": "powershell.exe",
+                "pid": 27228,
+                "parent": "asus_framework.exe",
+                "file_path": "C:\\Windows\\SysWOW64\\WindowsPowerShell\\v1.0\\powershell.exe",
+                "sha256": "3bfedaaa40d9e19e45a3ee10c0f14b1750b01619ebb9f39be3865bcfdacdd2e5",
+                "digital_signature": "Unknown",
+                "severity": "Low",
+                "score": 2,
+                "reasons": [
+                    "Unauthorized process (not in baseline)"
+                ]
+            }
+        ],
+        "scheduled_task_audit": [],
+        "startup_audit": [],
+        "service_audit": []
+    },
+    "summary": {
+        "total_alerts": 6,
+        "critical": 0,
+        "high": 3,
+        "medium": 2,
+        "low": 1
+    }
+}

@@ -1,0 +1,579 @@
+{
+    "agent_version": "1.2",
+    "host": "LAPTOP-UHBQJB4B",
+    "timestamp": "2026-02-23T14:07:10.752133+00:00",
+    "modules": {
+        "process_monitor": [
+            {
+                "alert_id": "daf4bde3-56c4-4e35-9209-380fc2e2bb4b",
+                "module": "process_monitor",
+                "type": "process",
+                "process_name": "msedgewebview2.exe",
+                "pid": 2184,
+                "parent": "WhatsApp.Root.exe",
+                "file_path": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\145.0.3800.70\\msedgewebview2.exe",
+                "sha256": "38444ea077b1a8de33271af21abef4d755ed541469fc0c48e76454a0b427deb0",
+                "digital_signature": "Unknown",
+                "severity": "High",
+                "score": 5,
+                "reasons": [
+                    "New executable not in baseline"
+                ]
+            },
+            {
+                "alert_id": "fa4f717e-12b2-4fb4-845d-6495fd8f93ff",
+                "module": "process_monitor",
+                "type": "process",
+                "process_name": "msedgewebview2.exe",
+                "pid": 3140,
+                "parent": "msedgewebview2.exe",
+                "file_path": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\145.0.3800.70\\msedgewebview2.exe",
+                "sha256": "38444ea077b1a8de33271af21abef4d755ed541469fc0c48e76454a0b427deb0",
+                "digital_signature": "Unknown",
+                "severity": "High",
+                "score": 5,
+                "reasons": [
+                    "New executable not in baseline"
+                ]
+            },
+            {
+                "alert_id": "f06fc766-e466-4d2e-9d37-b1f4ffc1f07b",
+                "module": "process_monitor",
+                "type": "process",
+                "process_name": "msedgewebview2.exe",
+                "pid": 3252,
+                "parent": "ms-teams.exe",
+                "file_path": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\145.0.3800.70\\msedgewebview2.exe",
+                "sha256": "38444ea077b1a8de33271af21abef4d755ed541469fc0c48e76454a0b427deb0",
+                "digital_signature": "Unknown",
+                "severity": "High",
+                "score": 5,
+                "reasons": [
+                    "New executable not in baseline"
+                ]
+            },
+            {
+                "alert_id": "4853244e-2420-4517-a23d-b20225e35256",
+                "module": "process_monitor",
+                "type": "process",
+                "process_name": "msedgewebview2.exe",
+                "pid": 3384,
+                "parent": "msedgewebview2.exe",
+                "file_path": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\145.0.3800.70\\msedgewebview2.exe",
+                "sha256": "38444ea077b1a8de33271af21abef4d755ed541469fc0c48e76454a0b427deb0",
+                "digital_signature": "Unknown",
+                "severity": "High",
+                "score": 5,
+                "reasons": [
+                    "New executable not in baseline"
+                ]
+            },
+            {
+                "alert_id": "81f31ef8-8ae3-4d1e-beca-1bf01ff3d348",
+                "module": "process_monitor",
+                "type": "process",
+                "process_name": "msedgewebview2.exe",
+                "pid": 3396,
+                "parent": "msedgewebview2.exe",
+                "file_path": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\145.0.3800.70\\msedgewebview2.exe",
+                "sha256": "38444ea077b1a8de33271af21abef4d755ed541469fc0c48e76454a0b427deb0",
+                "digital_signature": "Unknown",
+                "severity": "High",
+                "score": 5,
+                "reasons": [
+                    "New executable not in baseline"
+                ]
+            },
+            {
+                "alert_id": "ed4ae884-ddb0-4c53-afc3-a24713f61c7d",
+                "module": "process_monitor",
+                "type": "process",
+                "process_name": "msedgewebview2.exe",
+                "pid": 4120,
+                "parent": "msedgewebview2.exe",
+                "file_path": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\145.0.3800.70\\msedgewebview2.exe",
+                "sha256": "38444ea077b1a8de33271af21abef4d755ed541469fc0c48e76454a0b427deb0",
+                "digital_signature": "Unknown",
+                "severity": "High",
+                "score": 5,
+                "reasons": [
+                    "New executable not in baseline"
+                ]
+            },
+            {
+                "alert_id": "e6d6ef09-1f92-4708-a05d-00be8de0bdba",
+                "module": "process_monitor",
+                "type": "process",
+                "process_name": "msedgewebview2.exe",
+                "pid": 6252,
+                "parent": "msedgewebview2.exe",
+                "file_path": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\145.0.3800.70\\msedgewebview2.exe",
+                "sha256": "38444ea077b1a8de33271af21abef4d755ed541469fc0c48e76454a0b427deb0",
+                "digital_signature": "Unknown",
+                "severity": "High",
+                "score": 5,
+                "reasons": [
+                    "New executable not in baseline"
+                ]
+            },
+            {
+                "alert_id": "71e7866b-2ee4-42ea-a4b8-646f5ee47184",
+                "module": "process_monitor",
+                "type": "process",
+                "process_name": "msedgewebview2.exe",
+                "pid": 7100,
+                "parent": "Widgets.exe",
+                "file_path": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\145.0.3800.70\\msedgewebview2.exe",
+                "sha256": "38444ea077b1a8de33271af21abef4d755ed541469fc0c48e76454a0b427deb0",
+                "digital_signature": "Unknown",
+                "severity": "High",
+                "score": 5,
+                "reasons": [
+                    "New executable not in baseline"
+                ]
+            },
+            {
+                "alert_id": "433c9b6c-23db-402c-a22e-c78436ed0334",
+                "module": "process_monitor",
+                "type": "process",
+                "process_name": "msedgewebview2.exe",
+                "pid": 9144,
+                "parent": "msedgewebview2.exe",
+                "file_path": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\145.0.3800.70\\msedgewebview2.exe",
+                "sha256": "38444ea077b1a8de33271af21abef4d755ed541469fc0c48e76454a0b427deb0",
+                "digital_signature": "Unknown",
+                "severity": "High",
+                "score": 5,
+                "reasons": [
+                    "New executable not in baseline"
+                ]
+            },
+            {
+                "alert_id": "4f855c5f-fff5-465b-a234-f835e463d1d2",
+                "module": "process_monitor",
+                "type": "process",
+                "process_name": "M365Copilot.exe",
+                "pid": 10060,
+                "parent": null,
+                "file_path": "C:\\Program Files\\WindowsApps\\Microsoft.MicrosoftOfficeHub_19.2602.50221.0_x64__8wekyb3d8bbwe\\M365Copilot.exe",
+                "sha256": "cd75a367124b50d63ebbeac50b0fbf1f72cda14ceabcc75759a80da28ef2747e",
+                "digital_signature": "Unknown",
+                "severity": "High",
+                "score": 5,
+                "reasons": [
+                    "New executable not in baseline"
+                ]
+            },
+            {
+                "alert_id": "eb60ef7e-6717-4821-8933-8ea23cc991db",
+                "module": "process_monitor",
+                "type": "process",
+                "process_name": "msedgewebview2.exe",
+                "pid": 11032,
+                "parent": "msedgewebview2.exe",
+                "file_path": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\145.0.3800.70\\msedgewebview2.exe",
+                "sha256": "38444ea077b1a8de33271af21abef4d755ed541469fc0c48e76454a0b427deb0",
+                "digital_signature": "Unknown",
+                "severity": "High",
+                "score": 5,
+                "reasons": [
+                    "New executable not in baseline"
+                ]
+            },
+            {
+                "alert_id": "85858f2a-2899-4d32-a13e-4052b09c2448",
+                "module": "process_monitor",
+                "type": "process",
+                "process_name": "msedgewebview2.exe",
+                "pid": 11332,
+                "parent": "msedgewebview2.exe",
+                "file_path": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\145.0.3800.70\\msedgewebview2.exe",
+                "sha256": "38444ea077b1a8de33271af21abef4d755ed541469fc0c48e76454a0b427deb0",
+                "digital_signature": "Unknown",
+                "severity": "High",
+                "score": 5,
+                "reasons": [
+                    "New executable not in baseline"
+                ]
+            },
+            {
+                "alert_id": "659be276-1fc6-4b99-8882-71932f80be57",
+                "module": "process_monitor",
+                "type": "process",
+                "process_name": "msedgewebview2.exe",
+                "pid": 13424,
+                "parent": "msedgewebview2.exe",
+                "file_path": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\145.0.3800.70\\msedgewebview2.exe",
+                "sha256": "38444ea077b1a8de33271af21abef4d755ed541469fc0c48e76454a0b427deb0",
+                "digital_signature": "Unknown",
+                "severity": "High",
+                "score": 5,
+                "reasons": [
+                    "New executable not in baseline"
+                ]
+            },
+            {
+                "alert_id": "c74b4214-1182-4f64-a8c6-5b268e0e995d",
+                "module": "process_monitor",
+                "type": "process",
+                "process_name": "msedgewebview2.exe",
+                "pid": 14396,
+                "parent": "SearchHost.exe",
+                "file_path": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\145.0.3800.70\\msedgewebview2.exe",
+                "sha256": "38444ea077b1a8de33271af21abef4d755ed541469fc0c48e76454a0b427deb0",
+                "digital_signature": "Unknown",
+                "severity": "High",
+                "score": 5,
+                "reasons": [
+                    "New executable not in baseline"
+                ]
+            },
+            {
+                "alert_id": "227338d5-f76b-4049-bcc7-6d3acf77ac66",
+                "module": "process_monitor",
+                "type": "process",
+                "process_name": "msedgewebview2.exe",
+                "pid": 15272,
+                "parent": "msedgewebview2.exe",
+                "file_path": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\145.0.3800.70\\msedgewebview2.exe",
+                "sha256": "38444ea077b1a8de33271af21abef4d755ed541469fc0c48e76454a0b427deb0",
+                "digital_signature": "Unknown",
+                "severity": "High",
+                "score": 5,
+                "reasons": [
+                    "New executable not in baseline"
+                ]
+            },
+            {
+                "alert_id": "678739cb-1500-4e9c-a392-6c38c2cdc44e",
+                "module": "process_monitor",
+                "type": "process",
+                "process_name": "msedgewebview2.exe",
+                "pid": 15728,
+                "parent": "msedgewebview2.exe",
+                "file_path": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\145.0.3800.70\\msedgewebview2.exe",
+                "sha256": "38444ea077b1a8de33271af21abef4d755ed541469fc0c48e76454a0b427deb0",
+                "digital_signature": "Unknown",
+                "severity": "High",
+                "score": 5,
+                "reasons": [
+                    "New executable not in baseline"
+                ]
+            },
+            {
+                "alert_id": "ff4474e8-ebfb-476f-b88f-259cabcef3e0",
+                "module": "process_monitor",
+                "type": "process",
+                "process_name": "msedgewebview2.exe",
+                "pid": 16676,
+                "parent": "msedgewebview2.exe",
+                "file_path": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\145.0.3800.70\\msedgewebview2.exe",
+                "sha256": "38444ea077b1a8de33271af21abef4d755ed541469fc0c48e76454a0b427deb0",
+                "digital_signature": "Unknown",
+                "severity": "High",
+                "score": 5,
+                "reasons": [
+                    "New executable not in baseline"
+                ]
+            },
+            {
+                "alert_id": "bc2b42e6-19ad-4dc3-ac25-21c38a5c03a8",
+                "module": "process_monitor",
+                "type": "process",
+                "process_name": "msedgewebview2.exe",
+                "pid": 16708,
+                "parent": "msedgewebview2.exe",
+                "file_path": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\145.0.3800.70\\msedgewebview2.exe",
+                "sha256": "38444ea077b1a8de33271af21abef4d755ed541469fc0c48e76454a0b427deb0",
+                "digital_signature": "Unknown",
+                "severity": "High",
+                "score": 5,
+                "reasons": [
+                    "New executable not in baseline"
+                ]
+            },
+            {
+                "alert_id": "975eaa06-57ab-4df1-b808-6f028087870f",
+                "module": "process_monitor",
+                "type": "process",
+                "process_name": "msedgewebview2.exe",
+                "pid": 17368,
+                "parent": "msedgewebview2.exe",
+                "file_path": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\145.0.3800.70\\msedgewebview2.exe",
+                "sha256": "38444ea077b1a8de33271af21abef4d755ed541469fc0c48e76454a0b427deb0",
+                "digital_signature": "Unknown",
+                "severity": "High",
+                "score": 5,
+                "reasons": [
+                    "New executable not in baseline"
+                ]
+            },
+            {
+                "alert_id": "1aaed0cb-b9e1-4a0e-b2e3-c722675b50d4",
+                "module": "process_monitor",
+                "type": "process",
+                "process_name": "msedgewebview2.exe",
+                "pid": 17608,
+                "parent": "msedgewebview2.exe",
+                "file_path": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\145.0.3800.70\\msedgewebview2.exe",
+                "sha256": "38444ea077b1a8de33271af21abef4d755ed541469fc0c48e76454a0b427deb0",
+                "digital_signature": "Unknown",
+                "severity": "High",
+                "score": 5,
+                "reasons": [
+                    "New executable not in baseline"
+                ]
+            },
+            {
+                "alert_id": "8e23d2dc-e25f-40aa-9eb6-674ad3961964",
+                "module": "process_monitor",
+                "type": "process",
+                "process_name": "msedgewebview2.exe",
+                "pid": 17688,
+                "parent": "msedgewebview2.exe",
+                "file_path": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\145.0.3800.70\\msedgewebview2.exe",
+                "sha256": "38444ea077b1a8de33271af21abef4d755ed541469fc0c48e76454a0b427deb0",
+                "digital_signature": "Unknown",
+                "severity": "High",
+                "score": 5,
+                "reasons": [
+                    "New executable not in baseline"
+                ]
+            },
+            {
+                "alert_id": "f572af71-853c-41ef-96fa-83881e3e937b",
+                "module": "process_monitor",
+                "type": "process",
+                "process_name": "msedgewebview2.exe",
+                "pid": 18168,
+                "parent": "msedgewebview2.exe",
+                "file_path": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\145.0.3800.70\\msedgewebview2.exe",
+                "sha256": "38444ea077b1a8de33271af21abef4d755ed541469fc0c48e76454a0b427deb0",
+                "digital_signature": "Unknown",
+                "severity": "High",
+                "score": 5,
+                "reasons": [
+                    "New executable not in baseline"
+                ]
+            },
+            {
+                "alert_id": "1c4df545-f054-41ca-bea9-9a46bc77bd88",
+                "module": "process_monitor",
+                "type": "process",
+                "process_name": "msedgewebview2.exe",
+                "pid": 18184,
+                "parent": "msedgewebview2.exe",
+                "file_path": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\145.0.3800.70\\msedgewebview2.exe",
+                "sha256": "38444ea077b1a8de33271af21abef4d755ed541469fc0c48e76454a0b427deb0",
+                "digital_signature": "Unknown",
+                "severity": "High",
+                "score": 5,
+                "reasons": [
+                    "New executable not in baseline"
+                ]
+            },
+            {
+                "alert_id": "6d502825-5126-4e47-b746-61d91d647e6a",
+                "module": "process_monitor",
+                "type": "process",
+                "process_name": "msedgewebview2.exe",
+                "pid": 18260,
+                "parent": "msedgewebview2.exe",
+                "file_path": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\145.0.3800.70\\msedgewebview2.exe",
+                "sha256": "38444ea077b1a8de33271af21abef4d755ed541469fc0c48e76454a0b427deb0",
+                "digital_signature": "Unknown",
+                "severity": "High",
+                "score": 5,
+                "reasons": [
+                    "New executable not in baseline"
+                ]
+            },
+            {
+                "alert_id": "dc27e2bc-8fc0-4175-b71e-894b2a2319c2",
+                "module": "process_monitor",
+                "type": "process",
+                "process_name": "OneDrive.Sync.Service.exe",
+                "pid": 18672,
+                "parent": null,
+                "file_path": "C:\\Program Files\\Microsoft OneDrive\\26.017.0126.0002\\OneDrive.Sync.Service.exe",
+                "sha256": "5e28d17c0121868c5972e5cab5278b42eb3a33b8bed1b409380b514ec723d747",
+                "digital_signature": "Unknown",
+                "severity": "High",
+                "score": 5,
+                "reasons": [
+                    "New executable not in baseline"
+                ]
+            },
+            {
+                "alert_id": "101aef3d-893f-4488-85a7-15d1fdbdd5f1",
+                "module": "process_monitor",
+                "type": "process",
+                "process_name": "msedgewebview2.exe",
+                "pid": 18716,
+                "parent": "msedgewebview2.exe",
+                "file_path": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\145.0.3800.70\\msedgewebview2.exe",
+                "sha256": "38444ea077b1a8de33271af21abef4d755ed541469fc0c48e76454a0b427deb0",
+                "digital_signature": "Unknown",
+                "severity": "High",
+                "score": 5,
+                "reasons": [
+                    "New executable not in baseline"
+                ]
+            },
+            {
+                "alert_id": "3e118282-62d1-4b65-b5a1-40d4366ed0f6",
+                "module": "process_monitor",
+                "type": "process",
+                "process_name": "msedgewebview2.exe",
+                "pid": 19496,
+                "parent": "msedgewebview2.exe",
+                "file_path": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\145.0.3800.70\\msedgewebview2.exe",
+                "sha256": "38444ea077b1a8de33271af21abef4d755ed541469fc0c48e76454a0b427deb0",
+                "digital_signature": "Unknown",
+                "severity": "High",
+                "score": 5,
+                "reasons": [
+                    "New executable not in baseline"
+                ]
+            },
+            {
+                "alert_id": "9a2b9343-b479-449f-b6c1-b1b601564890",
+                "module": "process_monitor",
+                "type": "process",
+                "process_name": "msedgewebview2.exe",
+                "pid": 20784,
+                "parent": "msedgewebview2.exe",
+                "file_path": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\145.0.3800.70\\msedgewebview2.exe",
+                "sha256": "38444ea077b1a8de33271af21abef4d755ed541469fc0c48e76454a0b427deb0",
+                "digital_signature": "Unknown",
+                "severity": "High",
+                "score": 5,
+                "reasons": [
+                    "New executable not in baseline"
+                ]
+            },
+            {
+                "alert_id": "d0d42a5a-6394-4315-afd4-189f4c5253ab",
+                "module": "process_monitor",
+                "type": "process",
+                "process_name": "msedgewebview2.exe",
+                "pid": 22056,
+                "parent": "msedgewebview2.exe",
+                "file_path": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\145.0.3800.70\\msedgewebview2.exe",
+                "sha256": "38444ea077b1a8de33271af21abef4d755ed541469fc0c48e76454a0b427deb0",
+                "digital_signature": "Unknown",
+                "severity": "High",
+                "score": 5,
+                "reasons": [
+                    "New executable not in baseline"
+                ]
+            },
+            {
+                "alert_id": "eb38ea37-bcb9-44f3-95f1-8b5da5765e2a",
+                "module": "process_monitor",
+                "type": "process",
+                "process_name": "FileSyncHelper.exe",
+                "pid": 23404,
+                "parent": "services.exe",
+                "file_path": "C:\\Program Files\\Microsoft OneDrive\\26.017.0126.0002\\FileSyncHelper.exe",
+                "sha256": "0f3b49ef356a67a999be45192d927d409114f6ed095d8fc2b0df84932a4c1a1f",
+                "digital_signature": "Unknown",
+                "severity": "High",
+                "score": 5,
+                "reasons": [
+                    "New executable not in baseline"
+                ]
+            },
+            {
+                "alert_id": "fd3537b1-a732-4d97-b17a-0e8706d2c84f",
+                "module": "process_monitor",
+                "type": "process",
+                "process_name": "msedgewebview2.exe",
+                "pid": 23504,
+                "parent": "msedgewebview2.exe",
+                "file_path": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\145.0.3800.70\\msedgewebview2.exe",
+                "sha256": "38444ea077b1a8de33271af21abef4d755ed541469fc0c48e76454a0b427deb0",
+                "digital_signature": "Unknown",
+                "severity": "High",
+                "score": 5,
+                "reasons": [
+                    "New executable not in baseline"
+                ]
+            },
+            {
+                "alert_id": "f9c28ad7-d4a7-4440-8556-b310eca1a5ef",
+                "module": "process_monitor",
+                "type": "process",
+                "process_name": "msedgewebview2.exe",
+                "pid": 24868,
+                "parent": "msedgewebview2.exe",
+                "file_path": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\145.0.3800.70\\msedgewebview2.exe",
+                "sha256": "38444ea077b1a8de33271af21abef4d755ed541469fc0c48e76454a0b427deb0",
+                "digital_signature": "Unknown",
+                "severity": "High",
+                "score": 5,
+                "reasons": [
+                    "New executable not in baseline"
+                ]
+            },
+            {
+                "alert_id": "98fc2a78-fe53-4915-9521-07068b7ac3c3",
+                "module": "process_monitor",
+                "type": "process",
+                "process_name": "msedgewebview2.exe",
+                "pid": 25624,
+                "parent": "msedgewebview2.exe",
+                "file_path": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\145.0.3800.70\\msedgewebview2.exe",
+                "sha256": "38444ea077b1a8de33271af21abef4d755ed541469fc0c48e76454a0b427deb0",
+                "digital_signature": "Unknown",
+                "severity": "High",
+                "score": 5,
+                "reasons": [
+                    "New executable not in baseline"
+                ]
+            },
+            {
+                "alert_id": "1f649d01-1b58-4468-951f-ac13a0a8d1a4",
+                "module": "process_monitor",
+                "type": "process",
+                "process_name": "msedgewebview2.exe",
+                "pid": 26544,
+                "parent": "M365Copilot.exe",
+                "file_path": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\145.0.3800.70\\msedgewebview2.exe",
+                "sha256": "38444ea077b1a8de33271af21abef4d755ed541469fc0c48e76454a0b427deb0",
+                "digital_signature": "Unknown",
+                "severity": "High",
+                "score": 5,
+                "reasons": [
+                    "New executable not in baseline"
+                ]
+            },
+            {
+                "alert_id": "0f3627e0-6e03-4757-a125-560dc604218c",
+                "module": "process_monitor",
+                "type": "process",
+                "process_name": "FileCoAuth.exe",
+                "pid": 26744,
+                "parent": "svchost.exe",
+                "file_path": "C:\\Program Files\\Microsoft OneDrive\\26.017.0126.0002\\FileCoAuth.exe",
+                "sha256": "87d29582eaa65556fe2d37b40c50852780ec2129e965bb2475bc766bb10a392c",
+                "digital_signature": "Unknown",
+                "severity": "High",
+                "score": 5,
+                "reasons": [
+                    "New executable not in baseline"
+                ]
+            }
+        ],
+        "scheduled_task_audit": [],
+        "startup_audit": [],
+        "service_audit": []
+    },
+    "summary": {
+        "total_alerts": 35,
+        "critical": 0,
+        "high": 35,
+        "medium": 0,
+        "low": 0
+    }
+}

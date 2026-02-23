@@ -1,0 +1,80 @@
+{
+  "trusted_directories": [
+    "c:\\windows\\system32\\",
+    "c:\\program files\\",
+    "c:\\program files (x86)\\"
+  ],
+
+  "suspicious_directories": [
+    "c:\\users\\public\\",
+    "appdata\\local\\temp\\"
+  ],
+
+  "suspicious_process_names": [
+    "mimikatz.exe",
+    "psexec.exe"
+  ],
+
+  "blacklist_processes": [
+    "badprocess.exe",
+    "malware.exe"
+  ],
+
+  "scripting_engines": [
+    "powershell.exe",
+    "cmd.exe",
+    "wscript.exe",
+    "cscript.exe"
+  ],
+
+  "office_processes": [
+    "winword.exe",
+    "excel.exe",
+    "powerpnt.exe"
+  ],
+
+  "browser_processes": [
+    "chrome.exe",
+    "msedge.exe",
+    "brave.exe",
+    "firefox.exe"
+  ],
+
+  "powershell_flags": [
+    "-enc",
+    "-encodedcommand",
+    "-nop",
+    "-executionpolicy bypass"
+  ],
+
+  "trusted_vendors": [
+    "microsoft",
+    "google",
+    "adobe"
+  ],
+
+  "mitre_map": {
+    "T1059": "Command and Scripting Interpreter",
+    "T1547": "Boot or Logon Autostart Execution",
+    "T1204": "User Execution",
+    "T1036": "Masquerading",
+    "T1105": "Ingress Tool Transfer"
+  },
+
+  "baseline_score": 2,
+  "suspicious_name_score": 3,
+  "blacklist_score": 6,
+  "suspicious_dir_score": 3,
+  "office_scripting_score": 5,
+  "browser_scripting_score": 4,
+  "powershell_flag_score": 4,
+  "scripting_engine_score": 4,
+  "system_context_score": 3,
+
+  "unsigned_score": 3,
+  "signed_score_reduce": 1,
+  "microsoft_trusted_score_reduce": 2,
+  "trusted_vendor_score_reduce": 2,
+
+  "high_risk_threshold": 7
+}

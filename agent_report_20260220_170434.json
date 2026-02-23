@@ -1,0 +1,18 @@
+{
+    "agent_version": "1.2",
+    "host": "LAPTOP-UHBQJB4B",
+    "timestamp": "2026-02-20T17:04:34.620758+00:00",
+    "modules": {
+        "process_monitor": [],
+        "scheduled_task_audit": [],
+        "startup_audit": [],
+        "service_audit": []
+    },
+    "summary": {
+        "total_alerts": 0,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+    }
+}
